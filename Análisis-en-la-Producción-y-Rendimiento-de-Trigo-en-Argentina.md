@@ -332,8 +332,12 @@ Es importante tener en cuenta que este análisis se basa en información disponi
 5. **Fortalecimiento de la economía local y nacional:**
    Una mayor producción de trigo puede impulsar las economías locales y nacionales, generando empleo y promoviendo el desarrollo rural.
 
-Además, investigaciones recientes han identificado genes que no solo aumentan el rendimiento del trigo, sino que también incrementan su contenido proteico hasta en un 25%, mejorando así su valor nutricional. citeturn0search0
+Además, investigaciones recientes han identificado genes que no solo aumentan el rendimiento del trigo, sino que también incrementan su contenido proteico hasta en un 25%, mejorando así su valor nutricional. 
 
-Por otro lado, estudios han demostrado que la diversificación de cultivos y la rotación adecuada pueden incrementar el rendimiento del trigo entre un 5% y un 19%, dependiendo del tipo de suelo, lo que resalta la importancia de prácticas agrícolas sostenibles. citeturn0search1
+https://fundacion-antama.org/descubrimientos-geneticos-para-mejorar-los-rendimientos-del-trigo-y-aumentar-su-contenido-de-proteina/?utm_source=chatgpt.com
+
+Por otro lado, estudios han demostrado que la diversificación de cultivos y la rotación adecuada pueden incrementar el rendimiento del trigo entre un 5% y un 19%, dependiendo del tipo de suelo, lo que resalta la importancia de prácticas agrícolas sostenibles. 
+
+https://agroyeconomia.com/el-trigo-es-el-cultivo-que-mas-beneficios-aporta-al-sistema/?utm_source=chatgpt.com
 
 En resumen, aumentar el rendimiento del trigo es fundamental para mejorar la productividad agrícola, garantizar la seguridad alimentaria y promover el desarrollo económico sostenible. 
